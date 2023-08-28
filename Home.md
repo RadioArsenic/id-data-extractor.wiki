@@ -10,7 +10,7 @@ eg
 Brief description of page, link to page
 
 
-[[## Project Description|https://github.com/RadioArsenic/id-validation/wiki/Project-Description]]
+## [[Project Description|https://github.com/RadioArsenic/id-validation/wiki/Project-Description]]
 A detailed description of [title]. 
 
 
