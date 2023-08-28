@@ -5,7 +5,7 @@
 A detailed description of [project title]. 
 
 
-## [[Installation Guide|]]
+## [[Installation Guide|https://github.com/RadioArsenic/id-validation/wiki/Installation-Guide]]
 Instructions to install and run the project. Includes further tutorials, and use case examples. 
 
 
