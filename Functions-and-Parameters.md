@@ -1,5 +1,3 @@
-# Functions and Parameters
-
 eg
 
 ### Function Title
