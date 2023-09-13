@@ -2,7 +2,7 @@
 
 ## Initial Set-Up 
 
-#### Flask - venv setup  
+### Flask - venv setup  
 First, begin by creating the venv and install the dependencies:
 
     python3 -m venv venv
