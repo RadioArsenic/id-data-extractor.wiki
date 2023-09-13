@@ -1,5 +1,3 @@
-# Glossary
-
 ### Contents
 
 #### Word
