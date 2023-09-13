@@ -9,12 +9,11 @@ First, begin by creating the venv and install the dependencies:
     pip install -r requirements.txt 
 
 Next, activate the virtual environment
-    window users:
-        
+    
+windows users:
         venv\Scripts\activate
 
-    linux / mac:
-
+linux / mac:
         source venv/bin/activate
     
 Once you are in the newly created virtual environment, install flask as follows:
