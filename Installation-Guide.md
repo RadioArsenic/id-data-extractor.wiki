@@ -8,7 +8,7 @@ First, begin by creating the venv and install the dependencies:
     python3 -m venv venv
     pip install -r requirements.txt 
 
-Next, activate the virtual environment
+Next, activate the virtual environment  
     
 windows users:
         venv\Scripts\activate
