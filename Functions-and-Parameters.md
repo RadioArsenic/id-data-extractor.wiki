@@ -1,3 +1,4 @@
+**rough draft**
 eg
 
 ### Function Title
@@ -21,3 +22,8 @@ eg
 - input is the output text from imageToText()
 - transforms to json file
 - no output? only json file?
+
+### detectWatermark(image_path, watermark_path)
+- input is the image of the license, and the watermark for the given license
+- detects the watermarks within the image
+- returns the original image + squares around the found matches
