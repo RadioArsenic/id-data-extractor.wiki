@@ -1,5 +1,5 @@
 # [Project Title]
--very brief description of the project.
+[project title] is an SDK containing a Python app that extracts and interprets data from images of ID documents — namely Australian licences, and all passports — and passes the data to a Flutter app in JSON format. 
 
 ## [[Project Description|https://github.com/RadioArsenic/id-validation/wiki/Project-Description]]
 A detailed description of [project title]. 
