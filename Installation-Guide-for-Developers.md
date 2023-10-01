@@ -15,12 +15,12 @@ Next, activate the virtual environment
     
 windows users:  
 
-        venv\Scripts\activate
+    venv\Scripts\activate
 
 linux / mac:  
 
-        source venv/bin/activate
-    
+    source venv/bin/activate
+   
 Once you are in the newly created virtual environment, install flask as follows:
     
     pip install flask
@@ -38,43 +38,38 @@ If on windows, run WSL
 Have python 3.8 downloaded
 Create and run the venv:
 
-        virtualenv -p /usr/bin/python3.8 venv		
-        source venv/bin/activate
+    virtualenv -p /usr/bin/python3.8 venv		
+    source venv/bin/activate
 
 # Install lexNLP and test if it worked:
 
-        pip install lexnlp
-        python3.8
+    pip install lexnlp
+    python3.8
+
 The following should return [datetime.date(2020, 3, 15)]
-```python3.8
-import lexnlp.extract.en.dates as dates
-text = "This agreement shall terminate on the 15th day of March, 2020."
-print(list(dates.get_dates(text)))
-```
+
+    import lexnlp.extract.en.dates as dates
+    text = "This agreement shall terminate on the 15th day of March, 2020."
+    print(list(dates.get_dates(text)))
 
 # Common Errors and Solutions
 
 Resource punkt not found. 
 Run:
 
-```
-import nltk
-nltk.download('punkt')
-nltk.download('averaged_perceptron_tagger')
-```
+    import nltk
+    nltk.download('punkt')
+    nltk.download('averaged_perceptron_tagger')
 
 Trying to unpickle estimator SelectKBest from version 0.23.1 when using version 0.24.0
 Run:
-```
-pip install --user -U scikit-learn==0.23.1
-```
+
+    pip install --user -U scikit-learn==0.23.1
 
 # Install requirements
 
-```
-sudo apt install tesseract-ocr
-pip install -r requirements.txt
-```
+    sudo apt install tesseract-ocr
+    pip install -r requirements.txt
 
 # Test Flutter App Installation and Set-Up 
 Setup steps for getting the flutter development environment running
