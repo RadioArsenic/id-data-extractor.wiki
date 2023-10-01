@@ -41,7 +41,7 @@ Create and run the venv:
     virtualenv -p /usr/bin/python3.8 venv		
     source venv/bin/activate
 
-# Install lexNLP and test if it worked:
+### Install lexNLP and test if it worked:
 
     pip install lexnlp
     python3.8
@@ -52,7 +52,7 @@ The following should return [datetime.date(2020, 3, 15)]
     text = "This agreement shall terminate on the 15th day of March, 2020."
     print(list(dates.get_dates(text)))
 
-# Common Errors and Solutions
+### Common Errors and Solutions
 
 Resource punkt not found. 
 Run:
@@ -66,7 +66,7 @@ Run:
 
     pip install --user -U scikit-learn==0.23.1
 
-# Install requirements
+### Install requirements
 
     sudo apt install tesseract-ocr
     pip install -r requirements.txt
