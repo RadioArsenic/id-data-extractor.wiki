@@ -11,7 +11,3 @@ Instructions to install and set up the project for further development.
 
 ## [[Functions and Parameters|]]
 Details on all of the functions within the projects. Includes descriptions, input and output examples, and use cases. 
-
-
-## [[Issues and Troubleshooting|]]
-Descriptions of current known issues, and their solutions where applicable. 
