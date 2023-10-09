@@ -1,24 +1,19 @@
-**rough draft**
-eg
-
-### Function Title
-
-- Description of use, what it is used for, why you would use it. 
-
-- Example input, default input, description of the input
-- Additional parameters
-- Example of use case
-- Example output/final result
-
-
 ### imageToText(image_path)
-- input is the path to a license/passport photo
-- draws any text from the image
-- utilises cv2 to manipulate the image
-- pytesseract to extract text from manipulated image
-- returns extracted text
+Input: filepath to photo of ID
+Output: extracted text
+imageToText() uses cv2 to manipulate the image the image and make it more readable. Then it uses pytesseract to extract the text from the image. Then it cleans up the text by removing any random characters that aren't found in ID documents. 
 
-### parsetoJSON(text)
-- input is the output text from imageToText()
-- transforms to json file
-- no output? only json file?
+
+### parseToJSON(text)
+Input: extracted text
+Output: json file
+parseToJSON() takes in the text extracted from the ID document and interprets it, creating first a python dictionary containing the data and then converting that into a JSON file. It uses regex to extract the date of birth, expiry date, and address, and it uses [TBD] to extract the person's name. The JSON file is formatted as follows:
+```
+{
+  "firstName":"John", 
+  "middleName":"William",
+  "lastName":"Doe",
+  "DateOfBirth":"26/04/1989",
+  "Address":"77 Sample Parade Perth WA 6000",
+}
+```
