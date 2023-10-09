@@ -72,32 +72,29 @@ Run:
     pip install -r requirements.txt
 
 # Test Flutter App Installation and Set-Up 
-Setup steps for getting the flutter development environment running
 
-download flutter sdk , have the environment variables set up
-run flutter doctor make sure to at least have the flutter , windows version and android toolchain checked.
-Make sure to have the licenses accepted (just press enter or type y after running "flutter doctor --android-licenses"
+1. Follow [these steps](https://docs.flutter.dev/get-started/install) to download the FlutterSDK and set up your environment
 
-run android studio, go to sdk manager under tools. (check that you have one of more recent versions android used)
+2. run android studio, go to sdk manager under tools. (check that you have one of more recent versions android used)
 next under sdk tools make sure the :
 Android SDK Command-line tools
 Android Emulator is ticked
 (if on an AMD platform make sure the option for hypervisor Driver for AMD...  is ticked.)
 turning on the intel emulator accelerator will increase the speed of processing - for intel computers (have to turn on virtualization : shld be on by default in the bios system)
 
-create an android emulator : open device manager ,
+3. create an android emulator : open device manager ,
 click on create device , and select a phone.
 after clicking next choose the latest api (in the case where these apis dont work for you, try the apis under "other images")
 
 android studio is only just for the emulator (would be working the development on vs code, but you can work with android studio)
 
-on vs code get the flutter extension (made by dart code)
+4. on vs code get the flutter extension (made by dart code)
 install the dart extension as well (probably downloaded automatically with flutter)
 
-run flutter new project after ctrl shift P
+5. run flutter new project after ctrl shift P
 name it what you desire to call it and it would create a default application for you. (in which i have already created so skip this one)
 
-at the bottom right, click on a device (choose the device emulator created previously)
+6. at the bottom right, click on a device (choose the device emulator created previously)
 once we have an android emulator running (nice!) we can finally run our flutter app in the emulator
 
-press lightning sign (hotreload) for a live changes
+7. press lightning sign (hotreload) for a live changes
