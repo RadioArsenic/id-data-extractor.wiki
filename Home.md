@@ -9,5 +9,5 @@ Instructions to install and run the project.
 Instructions to install and set up the project for further development.
 
 
-## [[Functions and Parameters|]]
-Details on all of the functions within the projects, including descriptions and input/output examples.
+## [[User Guide|]]
+Details on how to run the SDK and all of the functions within the projects, including descriptions and input/output examples.
