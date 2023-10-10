@@ -1,3 +1,5 @@
+Details on how to run the SDK and all of the functions within the projects, including descriptions and input/output examples.
+
 ### imageToText(image_path)
 Input: filepath to photo of ID
 Output: extracted text
