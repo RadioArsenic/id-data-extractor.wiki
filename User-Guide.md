@@ -15,7 +15,7 @@ parseToJSON() takes in the text extracted from the ID document and interprets it
   "firstName":"John", 
   "middleName":"William",
   "lastName":"Doe",
-  "DateOfBirth":"26/04/1989",
+  "dateOfBirth":"26/04/1989",
   "Address":"77 Sample Parade Perth WA 6000",
 }
 ```
