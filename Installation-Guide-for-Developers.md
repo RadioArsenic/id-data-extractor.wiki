@@ -74,7 +74,7 @@ download and install Xserver - https://sourceforge.net/projects/vcxsrv/
 - When prompted with the permissions for using this executable, tick the choice for using in private network as well when prompted for the security.
 then run:
 
-    export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'):0.0)
+```export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'):0.0)```
 
 ### Install requirements
 
