@@ -27,7 +27,7 @@ Once you are in the newly created virtual environment, install flask as follows:
 
 To run the flask app use:
 
-    flask run
+    flask run --debug --cert=cert.pem --key=key.pem
 
 And finally to deactivate use:
 
@@ -65,6 +65,16 @@ Trying to unpickle estimator SelectKBest from version 0.23.1 when using version 
 Run:
 
     pip install --user -U scikit-learn==0.23.1
+
+[wsl terminal error: ](qt.qpa.xcb: could not connect to display)
+download and install Xserver - https://sourceforge.net/projects/vcxsrv/ 
+- After downloading, get a running instance of it by double clicking its executable.
+- Click 'next' 3 times, to reach a section with "disable access contol" tick that box
+- After that click 'next' until finish. 
+- When prompted with the permissions for using this executable, tick the choice for using in private network as well when prompted for the security.
+then run:
+
+    export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'):0.0)
 
 ### Install requirements
 
