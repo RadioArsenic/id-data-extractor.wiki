@@ -26,7 +26,8 @@ To close, run ctrl + c. To exit the virtual environment, run deactivate.
 ## Further Tutorials
 - any other specific tutorials (how to use certain functions/features)
 more information on using a real ssl certificate https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https
-- in the case where this error message is reached from wsl:
+
+in the case where this error message is reached from wsl:
 
 qt.qpa.xcb: could not connect to display 
 qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "/mnt/c/GitHub/id-validation/venv/lib/python3.8/site-packages/cv2/qt/plugins" even though it was found.
