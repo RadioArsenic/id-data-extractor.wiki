@@ -11,17 +11,23 @@ Python SDK: (on linux / wsl)
 After downloading our files, we can start the flask server setup. This requires you to have python installed.
 Open up a terminal in the desired folder, and run python3 -m venv venv
 This creates a virtual environment for our setup, enter into the virtual environment with:
- - source venv/bin/activate 
+
+   source venv/bin/activate 
+
 once in the virtual environment, download the dependencies from the requirements.txt
- - pip install -r requirements.txt
+
+   pip install -r requirements.txt
 
 Setting up https:
 we emulated the use of https by using self-signed certificates, in real production obtaining a CA certified ssl certificate will ensure the security of the client's transfer of sensitive data.
 Now we should be able to run the flask server
- - flask run --cert=cert.pem --key=key.pem
+
+   flask run --cert=cert.pem --key=key.pem
 
 To close, run ctrl + c. 
-To exit the virtual environment, run deactivate.
+To exit the virtual environment, run 
+
+   deactivate
 
 
 
