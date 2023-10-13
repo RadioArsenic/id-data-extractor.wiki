@@ -19,6 +19,7 @@ Setting up https:
 we emulated the use of https by using self-signed certificates, in real production obtaining a CA certified ssl certificate will ensure the security of the client's transfer of sensitive data.
 Now we should be able to run the flask server
  - flask run --cert=cert.pem --key=key.pem
+
 To close, run ctrl + c. 
 To exit the virtual environment, run deactivate.
 
