@@ -1,11 +1,11 @@
 # Set-Up and Use Guide
 
 ## Initial Set-Up 
-- how to install and use the sdk with their app
-- Emulating how their app could be:
-flutter app: 
+
+Emulating how their app could be:
+Using the flutter app we created: 
 Download flutter sdk and set up flutter.
-Transfer flutter_application folder to desired folder location. Run the main.dart file in android emulator.     (toberemoved : i probably have to test this as well, but im just imagining the whole flutter_application)
+Transfer flutter_application folder to desired folder location. Run the main.dart file in android emulator.     
 
 Python SDK: (on linux / wsl)
 After downloading our files, we can start the flask server setup. This requires you to have python installed.
