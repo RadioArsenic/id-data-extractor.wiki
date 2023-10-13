@@ -12,11 +12,11 @@ After downloading our files, we can start the flask server setup. This requires 
 Open up a terminal in the desired folder, and run python3 -m venv venv
 This creates a virtual environment for our setup, enter into the virtual environment with:
 
-   source venv/bin/activate 
+    source venv/bin/activate 
 
 once in the virtual environment, download the dependencies from the requirements.txt
 
-   pip install -r requirements.txt
+    pip install -r requirements.txt
 
 Setting up https:
 we emulated the use of https by using self-signed certificates, in real production obtaining a CA certified ssl certificate will ensure the security of the client's transfer of sensitive data.
@@ -27,7 +27,7 @@ Now we should be able to run the flask server
 To close, run ctrl + c. 
 To exit the virtual environment, run 
 
-   deactivate
+    deactivate
 
 
 
@@ -47,7 +47,7 @@ try https://sourceforge.net/projects/vcxsrv/ , this is a terminal for wsl to use
 - After that click 'next' until finish. 
 - When prompted with the permissions for using this executable, tick the choice for using in private network as well when prompted for the security.
 Finally run :
- - export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'):0.0)
+    export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'):0.0)
 The error message should not be gone.
 
 
