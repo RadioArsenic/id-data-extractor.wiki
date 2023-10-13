@@ -34,12 +34,12 @@ qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "/mnt/c/GitHub/id-
 This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
 
 try https://sourceforge.net/projects/vcxsrv/ , this is a terminal for wsl to use through ssh. This is because the error is due to the inability to display an image from wsl.
-After downloading, get a running instance of it by double clicking its executable.
-Click 'next' 3 times, to reach a section with "disable access contol" tick that box
-After that click 'next' until finish. 
-When prompted with the permissions for using this executable, tick the choice for using in private network as well when prompted for the security.
+-After downloading, get a running instance of it by double clicking its executable.
+-Click 'next' 3 times, to reach a section with "disable access contol" tick that box
+-After that click 'next' until finish. 
+-When prompted with the permissions for using this executable, tick the choice for using in private network as well when prompted for the security.
 Finally run :
- export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'):0.0)
+ -export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'):0.0)
 The error message should not be gone.
 
 
