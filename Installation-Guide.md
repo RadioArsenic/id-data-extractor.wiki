@@ -19,7 +19,7 @@ once in the virtual environment, download the dependencies from the requirements
     pip install -r requirements.txt
 
 Setting up https:
-we emulated the use of https by using self-signed certificates, in real production obtaining a CA certified ssl certificate will ensure the security of the client's transfer of sensitive data.
+we emulated the use of https by using self-signed certificates, in moving towards production, obtaining a CA certified ssl certificate will ensure the security of the client's transfer of sensitive data. (please ensure not to use self-signed certificates during production as they were used just toe emulate real certificates)
 Now we should be able to run the flask server
 
    flask run --cert=cert.pem --key=key.pem
@@ -33,6 +33,7 @@ To exit the virtual environment, run
 
 ## Further Tutorials
 - any other specific tutorials (how to use certain functions/features)
+
 more information on using a real ssl certificate https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https
 
 in the case where this error message is reached from wsl:
