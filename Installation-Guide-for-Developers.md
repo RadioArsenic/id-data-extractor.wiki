@@ -6,8 +6,7 @@ TODO: Condense and refine, currently multiple venv set-ups
 
 If on windows, follow [this link](https://codetoprosper.com/tesseract-ocr-for-windows/) on how to install tesseract-ocr.
 
-Due to the dependencies used, ensure that the python version is 3.8 before proceeding.
-First, begin by creating the venv and install the dependencies:
+Firstly, begin by creating the venv and install the dependencies:
 
     python3 -m venv venv
     pip install -r requirements.txt 
