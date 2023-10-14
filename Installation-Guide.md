@@ -8,7 +8,7 @@ Download flutter sdk and set up flutter.
 Transfer flutter_application folder to desired folder location. Run the main.dart file in android emulator.     
 
 Python SDK: (on linux / wsl)
-After downloading our files, we can start the flask server setup. This requires you to have python installed.
+After downloading our files, we can start the flask server setup. This requires you to have python version 3.8 installed.
 Open up a terminal in the desired folder, and run python3 -m venv venv
 This creates a virtual environment for our setup, enter into the virtual environment with:
 
