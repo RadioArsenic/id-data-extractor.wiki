@@ -1,14 +1,13 @@
 # SDK Installation and Set-Up
 
-TODO: Condense and refine, currently multiple venv set-ups
+## Venv Set-Up for Flask and OCR 
 
-## OG Venv Set-Up for Flask and OCR 
-
-Prerequisites:
+### Prerequisites:
 - If on windows, follow [this link](https://codetoprosper.com/tesseract-ocr-for-windows/) on how to install tesseract-ocr.
 - If on windows, run WSL
 - Have python 3.8 downloaded
 
+### Steps
 Firstly, begin by creating the venv:
 
     virtualenv -p /usr/bin/python3.8 venv
@@ -25,25 +24,26 @@ linux / mac:
    
 Once you are in the newly created virtual environment, install the dependencies as follows:
 
-   sudo apt install tesseract-ocr
-   pip install -r requirements.txt  
-   pip install flask
+    sudo apt install tesseract-ocr
+    pip install -r requirements.txt  
+    pip install flask
 
 To run the flask app use:
 
     flask run --debug --cert=cert.pem --key=key.pem
 
-And finally to deactivate use:
+And finally to deactivate:
 
     deactivate
 
 ### Common Errors and Solutions
 
-[wsl terminal error: ](qt.qpa.xcb: could not connect to display)
-download and install Xserver - https://sourceforge.net/projects/vcxsrv/ 
+#### WSL Terminal Error: qt.qpa.xcb: could not connect to display
+
+- Download and install [Xserver](https://sourceforge.net/projects/vcxsrv/)
 - After downloading, get a running instance of it by double clicking its executable.
-- Click 'next' 3 times, to reach a section with "disable access contol" tick that box
-- After that click 'next' until finish. 
+- Click 'next' 3 times, to reach a section with "disable access control" then tick that box
+- After that click 'next' until finished. 
 - When prompted with the permissions for using this executable, tick the choice for using in private network as well when prompted for the security.
 then run:
 
