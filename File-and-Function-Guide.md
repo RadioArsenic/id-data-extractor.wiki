@@ -89,7 +89,7 @@ The `matchImage` function takes in an image and a base image, performs feature m
 #### Parameters:
 `image`: The image parameter is the input image that you want to match with the baseImage. It should be a numpy array representing the image
 
-`baseImage`: The baseImage parameter is the reference image that you want to match the input image with. It should be a numpy array representing an image
+`base_image`: The reference image that you want to match the input image with. It should be a numpy array representing an image
 
 #### Returns:
 The transformed image (img_final) which has been matched to the base image using feature matching and homography.
