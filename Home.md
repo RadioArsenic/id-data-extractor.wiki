@@ -4,10 +4,5 @@ ID Data Extractor is an SDK containing a Python app that extracts and interprets
 ## [[Installation Guide|https://github.com/RadioArsenic/id-validation/wiki/Installation-Guide]]
 Instructions to install and run the project.
 
-
-## [[Installation Guide for Developers|]]
-Instructions to install and set up the project for further development.
-
-
 ## [[User Guide|]]
 Details on how to run the SDK and all of the functions within the projects, including descriptions and input/output examples.
