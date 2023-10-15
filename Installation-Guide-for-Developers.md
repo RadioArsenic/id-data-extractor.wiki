@@ -85,28 +85,6 @@ export DISPLAY=$(echo $(grep nameserver /etc/resolv.conf | sed 's/nameserver //'
 
 # Test Flutter App Installation and Set-Up 
 
-1. Follow [these steps](https://docs.flutter.dev/get-started/install) to download the FlutterSDK and set up your environment
+1. Follow [these steps](https://docs.flutter.dev/get-started/install) to download the FlutterSDK and set up your environment.
 
-2. run android studio, go to sdk manager under tools. (check that you have one of more recent versions android used)
-next under sdk tools make sure the :
-Android SDK Command-line tools
-Android Emulator is ticked
-(if on an AMD platform make sure the option for hypervisor Driver for AMD...  is ticked.)
-turning on the intel emulator accelerator will increase the speed of processing - for intel computers (have to turn on virtualization : shld be on by default in the bios system)
-
-3. create an android emulator : open device manager ,
-click on create device , and select a phone.
-after clicking next choose the latest api (in the case where these apis dont work for you, try the apis under "other images")
-
-android studio is only just for the emulator (would be working the development on vs code, but you can work with android studio)
-
-4. on vs code get the flutter extension (made by dart code)
-install the dart extension as well (probably downloaded automatically with flutter)
-
-5. run flutter new project after ctrl shift P
-name it what you desire to call it and it would create a default application for you. (in which i have already created so skip this one)
-
-6. at the bottom right, click on a device (choose the device emulator created previously)
-once we have an android emulator running (nice!) we can finally run our flutter app in the emulator
-
-7. press lightning sign (hotreload) for a live changes
+2. The [Test drive](https://docs.flutter.dev/get-started/test-drive) section of the flutter guide will teach you how to create and run a flutter app. As we have already created a flutter app for testing purposes, you can skip the part about creating a new one.
