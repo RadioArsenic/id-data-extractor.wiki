@@ -14,13 +14,12 @@ Details on the files and functions within the src directory, including descripti
 - [check_api_key()](#check_api_key)
 - [formatted_state()](#formatted_state)
 - [extract_data()](#extract_data)
-
 - [crop_image_roi()](#crop_image_roi)
 - [preprocessing()](#preprocessing)
 - [display_image()](#display_image)
-- [match_image()](#match_image)
 - [extract_information()](#extract_information)
 - [date_builder()](#date_builder)
+- [adjust_zeros()](#adjust_zeros)
 - [month_conversion()](#month_conversion)
 - [date_formatter()](#date_formatter)
 - [validate_date()](#validate_date)
@@ -108,17 +107,6 @@ The function `displayImage` takes an image as input and displays it in a window 
 #### Returns:
 void
 
-### `match_image()`
-The `matchImage` function takes in an image and a base image, performs feature matching using the ORB algorithm, selects the best matches, finds the homography matrix, and transforms the image to have the same structure as the base image.
-
-#### Parameters:
-`image`: The image parameter is the input image that you want to match with the baseImage. It should be a numpy array representing the image
-
-`base_image`: The reference image that you want to match the input image with. It should be a numpy array representing an image
-
-#### Returns:
-The transformed image (img_final) which has been matched to the base image using feature matching and homography.
-
 ### `extract_information()`
 The function `extract_information` takes an image path and location as input, loads the image, resizes it, matches it with a base image based on the location, extracts information from specific regions of interest (ROIs) in the image using OCR, and returns the extracted information as a dictionary.
 
@@ -142,6 +130,15 @@ The function `date_builder` is a helper function that formats a date into "dd-mm
 
 #### Returns:
 A formatted date string in the format "dd-mm-yyyy".
+
+### `adjust_zeros()`
+The `adjust_zeros` function replaces any 0s or Os that have been incorrectly detected by the OCR program.
+
+#### Parameters:
+`date`: A string that represents a date in various formats
+
+#### Returns:
+The same date with any incorrect 0s and Os replaced
 
 ### `month_conversion()`
 The function `month_conversion` is a helper function that converts a month from letter format to number format.
