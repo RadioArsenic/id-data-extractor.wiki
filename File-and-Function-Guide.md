@@ -11,6 +11,10 @@ Details on the files and functions within the src directory, including descripti
 - [test_ocr.py](#test_ocrpy)
 
 # Functions
+- [check_api_key()](#check_api_key)
+- [formatted_state()](#formatted_state)
+- [extract_data()](#extract_data)
+
 - [crop_image_roi()](#crop_image_roi)
 - [preprocessing()](#preprocessing)
 - [display_image()](#display_image)
@@ -23,16 +27,37 @@ Details on the files and functions within the src directory, including descripti
 - [remove_file()](#remove_file)
 - [clean_up_date()](#clean_up_date)
 
+
 ***
 
 # `app.py`
-Communicates with the flutter app, calling functions from `ocr.py` to extract and format the information. 
+Communicates with the flutter app through https requests, calling functions from `ocr.py` to extract and format the information.
+ 
+### `allowed_file()`
+The function `allowed_file()` checks whether the image being passed through the request is an image type that the ocr program can read.
+#### Parameters:
+`filename`: the name of the image file 
+#### Returns:
+1 if valid image type, or 0 if invalid image type
+
+### `check_api_key()`:
+The function `check_api_key()` looks at every request the flask server receives and checks whether an api key is present in the request. Authenticating each request for whether the api key is valid before the request gets processed.
+#### Returns:
+request is allowed if api key present, else returns JSON object with error message about api key.
+
+### `formatted_state()`:
+The function `formatted_state()` formats the state selected from the flutter app which the ocr program will then be able to intepret.
+#### Returns:
+String of state in formatted form.
+
+### `/extractData`:
+This api call makes a post request to the server, returns a JSON object with the extracted data of the image to the flutter app. In the headers of this request should contain the api key, a string for selected state as well as the content of the image in the body.
 
 Possible error messages:
 ```
 403: Missing or invalid API key
-400: No file in the request
-400: No selected file
+400: No File with appropriate key value for extraction
+400: No image content in file of request
 400: Improper image please retake
 400: File type not allowed
 ```
