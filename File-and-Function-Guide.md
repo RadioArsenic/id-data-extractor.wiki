@@ -198,9 +198,7 @@ The roi coordinates in `ocr.py` are in the format (x, y, w, h). Click on the top
 ## `test_ocr.py`
 This file is used to test the ocr program against sample IDs. 
 
-To test an ID, call `test_extract_information` with the 
-
-To add more tests, 
+To run the program, call pytest from the terminal.
 
 ***
 
